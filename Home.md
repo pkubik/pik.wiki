@@ -1,5 +1,13 @@
 # Build and run
 
+## Prerequisites
+
+* Git
+* JDK 1.8
+* Maven
+
+## Instructions
+
 First clone the repository and enter its directory:
 ```
 $ git clone https://github.com/pkubik/pik.git
