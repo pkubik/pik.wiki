@@ -22,3 +22,6 @@ $ mvn spring-boot:run
 ```
 
 You can kill the running server with the keyboard interrupt `CTRL+C`.
+
+
+> Note: Maven will check for changes and repeat only the necessary steps during consequent runs.
