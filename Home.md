@@ -4,4 +4,4 @@ Project provides a microservice for managing scoreboards or rankings. The servic
 
 The two main entities are players and games which are in many-to-many relationship. The service stores information about their interactions (e.g. player score in particular game session or ranking of players in particular game session), and provides various overviews.
 
-An example use case would involve a game distribution platform like Steam, Origin or Kongregate (both already has such services) which have a proper mechanisms to integrate into games and extract interesting data.
+An example use case would involve a game distribution platform like [Steam](www.steampowered.com), [Origin](www.origin.com) or [Kongregate](www.kongregate.com) (both already has such services) which have a proper mechanisms to integrate into games and extract interesting data.
