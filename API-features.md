@@ -1,5 +1,8 @@
 # API features
 
+## Overall information
+This is a REST API which is communicating using JSON structures.
+
 ## Storing
 1. Game sessions statistics - players and their scores
 2. Game specific **tags**
