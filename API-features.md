@@ -18,3 +18,24 @@ This is a REST API which is communicating using JSON structures.
 
 ## Future improvement ideas
 Weighted **tags** - numerical instead of binary association. Allows to store arbitrary parameters about player interaction - for example to implement *game progress* as a single **tag** representing the completion percentage.
+
+#Game management API
+
+In last release we added functionality of managing games from REST endpoints.
+
+## GET
+**/game/all** - returns list of all games added to the system
+
+## POST
+
+**/game/add** - registers new game in the system by adding game with its achievements
+
+    { "id" : "game_id",
+     "name" : "Game name",
+     "description" : "Game description",
+     "achievements" :
+     [
+      {"id":"achievement_id", "name":"Achievement name", "description":"Achievement description"}
+     ]
+     }
+
